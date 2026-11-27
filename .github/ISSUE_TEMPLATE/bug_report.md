@@ -7,32 +7,38 @@ assignees: ''
 
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+Describe el error
+Una descripción clara y concisa de en qué consiste el error.
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+Pasos para reproducir
+el comportamiento:
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+Ir a '...'
+Haz clic en '....'
+Desplácese hacia abajo hasta '....'
+Ver error
+Comportamiento esperado:
+Una descripción clara y concisa de lo que esperabas que sucediera.
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
+Capturas de pantalla:
+Si procede, añada capturas de pantalla para ayudar a explicar su problema.
 
-**Desktop (please complete the following information):**
- - OS: [e.g. iOS]
- - Browser [e.g. chrome, safari]
- - Version [e.g. 22]
+Ordenador de sobremesa (por favor, complete la siguiente información):
 
-**Smartphone (please complete the following information):**
- - Device: [e.g. iPhone6]
- - OS: [e.g. iOS8.1]
- - Browser [e.g. stock browser, safari]
- - Version [e.g. 22]
+Sistema operativo: [por ejemplo, iOS]
+Navegador [por ejemplo, Chrome, Safari]
+Versión [ej. 22]
+Smartphone (por favor, complete la siguiente información):
 
-**Additional context**
-Add any other context about the problem here.
+Dispositivo: [ej. iPhone 6]
+Sistema operativo: [por ejemplo, iOS 8.1]
+Navegador [por ejemplo, navegador predeterminado, Safari]
+Versión [ej. 22]
+Contexto adicional:
+Añada aquí cualquier otro contexto sobre el problema.
+
+Elementos adicionales opcionales
+Título predeterminado del problema:
+Asignados a:
+Etiquetas:
+Tipo: Ninguno
